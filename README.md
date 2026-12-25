@@ -1,6 +1,6 @@
 # mpc-usb-audio
 
-Turn a standalone MPC into a **32-in / 6-out USB audio interface** for REAPER or any other
+Turn a standalone MPC into a **32-in / 6-out USB audio interface** for any
 64-bit ASIO DAW — over plain USB Audio Class 2.0, with **no controller app, no SSH and no
 virtual stream**.
 
