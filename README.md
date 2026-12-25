@@ -1,5 +1,11 @@
 # mpc-usb-audio
 
+<div align="center">
+  <img src="docs/teaser.png" alt="MPC USB ASIO - 32-in / 6-out USB audio driver for a standalone MPC" width="100%">
+</div>
+
+> **32 IN · 6 OUT · 44.1 kHz · 64-bit ASIO** — plain USB Audio Class 2.0, **no controller app, no SSH, no virtual stream**. Just plug the MPC in and pick **MPC USB ASIO** in your DAW.
+
 Turn a standalone MPC into a **32-in / 6-out USB audio interface** for any
 64-bit ASIO DAW — over plain USB Audio Class 2.0, with **no controller app, no SSH and no
 virtual stream**.
