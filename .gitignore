@@ -1,0 +1,21 @@
+# build output
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.prev
+*.new
+*.zip
+
+# editor / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# python helpers
+__pycache__/
+*.pyc

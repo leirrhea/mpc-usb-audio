@@ -1,6 +1,8 @@
 MIT License
 
 Copyright (c) 2026 Leirrhea
+Portions of the MPC add-in (MPC/) derived from jacob-sabella/mpc-addin-usb-audio:
+Copyright (c) 2026 Jacob Sabella
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
